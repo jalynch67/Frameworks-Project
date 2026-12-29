@@ -1,11 +1,31 @@
-# macOS system files
-.DS_Store
+# Dependencies
+/node_modules
 
-# Dependencies (reinstalled with npm install)
-node_modules/
+# Next.js build output
+/.next/
+/out/
+/build
 
-# Environment variables hold secrets and must never be committed
+# Testing
+/coverage
+
+# Environment variables (secrets: never commit)
 .env*
+!.env.example
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+npm-debug.log*
+
+# OS and keys
+.DS_Store
+*.pem
 
 # Salesforce CLI folders (local only)
 .sf/
