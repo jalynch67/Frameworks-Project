@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+
+# Dependencies (reinstalled with npm install)
+node_modules/
+
+# Environment variables hold secrets and must never be committed
+.env*
+
+# Salesforce CLI folders (local only)
+.sf/
+.sfdx/
+sf/
