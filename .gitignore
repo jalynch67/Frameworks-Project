@@ -31,3 +31,6 @@ npm-debug.log*
 .sf/
 .sfdx/
 sf/
+
+# Prisma generated client (rebuilt from prisma/schema.prisma)
+/src/generated
