@@ -29,3 +29,19 @@ npm install
 cp .env.example .env
 npm run dev
 ```
+
+Then open http://localhost:3000.
+
+## Scripts
+
+| Command             | Description                                   |
+| ------------------- | --------------------------------------------- |
+| `npm run dev`       | Start the development server                  |
+| `npm run build`     | Create a production build                     |
+| `npm run start`     | Run the production build locally              |
+| `npm run lint`      | Check the code with ESLint                    |
+| `npm run typecheck` | Check the code for TypeScript errors          |
+| `npm run format`    | Format all files with Prettier                |
+| `npm run check`     | Run lint, typecheck and format check together |
+
+## Project status
