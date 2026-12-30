@@ -3,6 +3,8 @@
 Gatherly is a community events and meetup platform built with Next.js for the
 Full Stack Development Frameworks module.
 
+**Live demo:** https://gatherly-xxxx.vercel.app
+
 ## Features (planned)
 
 - Browse and search upcoming events by category, date and format
