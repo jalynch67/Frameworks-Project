@@ -13,8 +13,10 @@
     "check": "npm run lint && npm run typecheck && npm run format:check"
   },
   "dependencies": {
+    "@better-auth/prisma-adapter": "^1.7.32",
     "@prisma/adapter-neon": "^7.10.1",
     "@prisma/client": "^7.10.1",
+    "better-auth": "^1.7.32",
     "dotenv": "^18.0.10",
     "next": "16.5.3",
     "react": "19.3.1",
